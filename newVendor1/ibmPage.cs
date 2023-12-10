@@ -19,15 +19,43 @@ namespace newVendor1
 
         private void backButton_Click(object sender, EventArgs e)
         {
-            // Assuming 'categoriesPage' is the name of your categories page class
-            userCategoriesPage categoriesForm = new userCategoriesPage(); // Create an instance of the categories page
-            categoriesForm.Show(); // Show the categories page
+
+            assetsPage assetsForm = new assetsPage(this);
+
+            // Show the assetsPage form
+            assetsForm.Show();
+
+            // Optionally, you can close the current form if needed
             this.Hide();
+
+
         }
 
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             System.Diagnostics.Process.Start("https://www.ibm.com/uk-en");
+        }
+
+        private void webBrowser1_DocumentCompleted(object sender, WebBrowserDocumentCompletedEventArgs e)
+        {
+           
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void IbmMaximoButton_Click(object sender, EventArgs e)
+        {
+            // Hide the current form
+            this.Hide();
+
+            // Create an instance of the IbmMaximoPage form
+            IbmMaximoPage ibmMaximoForm = new IbmMaximoPage();
+
+            // Show the IbmMaximoPage form
+            ibmMaximoForm.Show();
         }
     }
 }

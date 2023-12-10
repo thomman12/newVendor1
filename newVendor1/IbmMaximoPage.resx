@@ -389,4 +389,7 @@
         qzb+f0f/PghMmd2wAAAAAElFTkSuQmCC
 </value>
   </data>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>IBM Maximo is a powerful enterprise asset management (EAM) software solution developed by IBM. It's designed to help organizations efficiently manage their assets, facilities, equipment, and related processes to optimize operations, increase asset lifespan, and reduce maintenance costs.</value>
+  </data>
 </root>

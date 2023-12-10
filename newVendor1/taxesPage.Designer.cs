@@ -29,30 +29,21 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(taxesPage));
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
+            this.reutersButton = new System.Windows.Forms.Button();
             this.backButton = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
-            // button1
+            // reutersButton
             // 
-            this.button1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button1.BackgroundImage")));
-            this.button1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.button1.Location = new System.Drawing.Point(228, 179);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(95, 85);
-            this.button1.TabIndex = 0;
-            this.button1.UseVisualStyleBackColor = true;
-            // 
-            // button2
-            // 
-            this.button2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button2.BackgroundImage")));
-            this.button2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.button2.Location = new System.Drawing.Point(437, 179);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(84, 85);
-            this.button2.TabIndex = 1;
-            this.button2.UseVisualStyleBackColor = true;
+            this.reutersButton.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("reutersButton.BackgroundImage")));
+            this.reutersButton.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.reutersButton.Location = new System.Drawing.Point(327, 201);
+            this.reutersButton.Name = "reutersButton";
+            this.reutersButton.Size = new System.Drawing.Size(95, 85);
+            this.reutersButton.TabIndex = 0;
+            this.reutersButton.UseVisualStyleBackColor = true;
+            this.reutersButton.Click += new System.EventHandler(this.reutersButton_Click);
             // 
             // backButton
             // 
@@ -64,24 +55,35 @@
             this.backButton.UseVisualStyleBackColor = true;
             this.backButton.Click += new System.EventHandler(this.backButton_Click);
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft YaHei UI", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(227, 25);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(308, 80);
+            this.label1.TabIndex = 4;
+            this.label1.Text = "CITISOFT";
+            // 
             // taxesPage
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.backButton);
-            this.Controls.Add(this.button2);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.reutersButton);
             this.Name = "taxesPage";
             this.Text = "taxesPage";
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
         #endregion
 
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button reutersButton;
         private System.Windows.Forms.Button backButton;
+        private System.Windows.Forms.Label label1;
     }
 }

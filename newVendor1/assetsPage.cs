@@ -13,6 +13,11 @@ namespace newVendor1
     public partial class assetsPage : Form
     {
         private Form previousPage;
+
+        public assetsPage()
+        {
+        }
+
         public assetsPage(Form prevPage)
         {
             InitializeComponent();

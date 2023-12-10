@@ -76,5 +76,10 @@ namespace newVendor1
             // Close the current form (optional, if needed)
             this.Hide();
         }
+
+        private void userCategoriesPage_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -13,6 +13,11 @@ namespace newVendor1
     public partial class portfolioManagementPage : Form
     {
         private Form previousPage;
+
+        public portfolioManagementPage()
+        {
+        }
+
         public portfolioManagementPage(Form prevPage)
         {
             InitializeComponent();
@@ -47,6 +52,20 @@ namespace newVendor1
             }
 
             this.Hide();
+        }
+
+        
+
+        private void orionButton_Click(object sender, EventArgs e)
+        {
+            // Hide the current form
+            this.Hide();
+
+            // Create an instance of the OrionPage form
+            orionPage orionForm = new orionPage();
+
+            // Show the OrionPage form
+            orionForm.Show();
         }
     }
 }
