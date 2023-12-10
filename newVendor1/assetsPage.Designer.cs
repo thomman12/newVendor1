@@ -31,7 +31,6 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(assetsPage));
             this.backButton = new System.Windows.Forms.Button();
             this.ibmButton = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
@@ -49,22 +48,12 @@
             // 
             this.ibmButton.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("ibmButton.BackgroundImage")));
             this.ibmButton.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.ibmButton.Location = new System.Drawing.Point(138, 203);
+            this.ibmButton.Location = new System.Drawing.Point(315, 192);
             this.ibmButton.Name = "ibmButton";
             this.ibmButton.Size = new System.Drawing.Size(128, 61);
             this.ibmButton.TabIndex = 1;
             this.ibmButton.UseVisualStyleBackColor = true;
             this.ibmButton.Click += new System.EventHandler(this.ibmButton_Click);
-            // 
-            // button4
-            // 
-            this.button4.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button4.BackgroundImage")));
-            this.button4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.button4.Location = new System.Drawing.Point(481, 196);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(85, 75);
-            this.button4.TabIndex = 4;
-            this.button4.UseVisualStyleBackColor = true;
             // 
             // label1
             // 
@@ -82,7 +71,6 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.button4);
             this.Controls.Add(this.ibmButton);
             this.Controls.Add(this.backButton);
             this.Name = "assetsPage";
@@ -96,7 +84,6 @@
 
         private System.Windows.Forms.Button backButton;
         private System.Windows.Forms.Button ibmButton;
-        private System.Windows.Forms.Button button4;
         private System.Windows.Forms.Label label1;
     }
 }

@@ -48,5 +48,19 @@ namespace newVendor1
 
             this.Hide();
         }
+
+       
+
+        private void navexButton_Click(object sender, EventArgs e)
+        {
+            // Hide the current form
+            this.Hide();
+
+            // Create an instance of the navexGlobalPage form
+            navexGlobalPage navexForm = new navexGlobalPage();
+
+            // Show the navexGlobalPage form
+            navexForm.Show();
+        }
     }
 }

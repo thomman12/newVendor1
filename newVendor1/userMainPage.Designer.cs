@@ -32,7 +32,6 @@
             this.searchTextBox = new System.Windows.Forms.TextBox();
             this.searchButton = new System.Windows.Forms.Button();
             this.categoriesButton = new System.Windows.Forms.Button();
-            this.vendorsButton = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label1
@@ -72,27 +71,18 @@
             this.categoriesButton.UseVisualStyleBackColor = true;
             this.categoriesButton.Click += new System.EventHandler(this.categoriesButton_Click);
             // 
-            // vendorsButton
-            // 
-            this.vendorsButton.Location = new System.Drawing.Point(312, 312);
-            this.vendorsButton.Name = "vendorsButton";
-            this.vendorsButton.Size = new System.Drawing.Size(89, 32);
-            this.vendorsButton.TabIndex = 4;
-            this.vendorsButton.Text = "Vendors";
-            this.vendorsButton.UseVisualStyleBackColor = true;
-            // 
             // userMainPage
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.vendorsButton);
             this.Controls.Add(this.categoriesButton);
             this.Controls.Add(this.searchButton);
             this.Controls.Add(this.searchTextBox);
             this.Controls.Add(this.label1);
             this.Name = "userMainPage";
             this.Text = "userMainPage";
+            this.Load += new System.EventHandler(this.userMainPage_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -104,6 +94,5 @@
         private System.Windows.Forms.TextBox searchTextBox;
         private System.Windows.Forms.Button searchButton;
         private System.Windows.Forms.Button categoriesButton;
-        private System.Windows.Forms.Button vendorsButton;
     }
 }

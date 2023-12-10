@@ -109,6 +109,7 @@
             this.Controls.Add(this.label1);
             this.Name = "userCategoriesPage";
             this.Text = "userCategoriesPage";
+            this.Load += new System.EventHandler(this.userCategoriesPage_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

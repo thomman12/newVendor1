@@ -46,23 +46,53 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="allVendorPage.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="allVendorPage.Designer.cs">
-      <DependentUpon>allVendorPage.cs</DependentUpon>
-    </Compile>
     <Compile Include="assetsPage.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="assetsPage.Designer.cs">
       <DependentUpon>assetsPage.cs</DependentUpon>
     </Compile>
+    <Compile Include="IbmMaximoPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IbmMaximoPage.Designer.cs">
+      <DependentUpon>IbmMaximoPage.cs</DependentUpon>
+    </Compile>
     <Compile Include="ibmPage.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="ibmPage.Designer.cs">
       <DependentUpon>ibmPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="navexGlobalPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="navexGlobalPage.Designer.cs">
+      <DependentUpon>navexGlobalPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OnesourcePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OnesourcePage.Designer.cs">
+      <DependentUpon>OnesourcePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OrionConnectPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OrionConnectPage.Designer.cs">
+      <DependentUpon>OrionConnectPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="orionPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="orionPage.Designer.cs">
+      <DependentUpon>orionPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PolicyTechPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PolicyTechPage.Designer.cs">
+      <DependentUpon>PolicyTechPage.cs</DependentUpon>
     </Compile>
     <Compile Include="portfolioManagementPage.cs">
       <SubType>Form</SubType>
@@ -77,6 +107,12 @@
     </Compile>
     <Compile Include="regulatoryPage.Designer.cs">
       <DependentUpon>regulatoryPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReutersPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReutersPage.Designer.cs">
+      <DependentUpon>ReutersPage.cs</DependentUpon>
     </Compile>
     <Compile Include="taxesPage.cs">
       <SubType>Form</SubType>
@@ -96,14 +132,29 @@
     <Compile Include="userMainPage.Designer.cs">
       <DependentUpon>userMainPage.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="allVendorPage.resx">
-      <DependentUpon>allVendorPage.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="assetsPage.resx">
       <DependentUpon>assetsPage.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="IbmMaximoPage.resx">
+      <DependentUpon>IbmMaximoPage.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ibmPage.resx">
       <DependentUpon>ibmPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="navexGlobalPage.resx">
+      <DependentUpon>navexGlobalPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OnesourcePage.resx">
+      <DependentUpon>OnesourcePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OrionConnectPage.resx">
+      <DependentUpon>OrionConnectPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="orionPage.resx">
+      <DependentUpon>orionPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PolicyTechPage.resx">
+      <DependentUpon>PolicyTechPage.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="portfolioManagementPage.resx">
       <DependentUpon>portfolioManagementPage.cs</DependentUpon>
@@ -119,6 +170,9 @@
     </Compile>
     <EmbeddedResource Include="regulatoryPage.resx">
       <DependentUpon>regulatoryPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReutersPage.resx">
+      <DependentUpon>ReutersPage.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="taxesPage.resx">
       <DependentUpon>taxesPage.cs</DependentUpon>
@@ -141,6 +195,26 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Acrobat">
+      <Guid>{E64169B3-3592-47D2-816E-602C5C13F328}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="AcrobatAccessLib">
+      <Guid>{C523F390-9C83-11D3-9094-00104BD0D535}</Guid>
+      <VersionMajor>3</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

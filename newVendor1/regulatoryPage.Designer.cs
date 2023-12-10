@@ -29,20 +29,10 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(regulatoryPage));
-            this.button3 = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.backButton = new System.Windows.Forms.Button();
+            this.navexButton = new System.Windows.Forms.Button();
             this.SuspendLayout();
-            // 
-            // button3
-            // 
-            this.button3.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button3.BackgroundImage")));
-            this.button3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.button3.Location = new System.Drawing.Point(369, 210);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(84, 74);
-            this.button3.TabIndex = 2;
-            this.button3.UseVisualStyleBackColor = true;
             // 
             // label1
             // 
@@ -64,14 +54,25 @@
             this.backButton.UseVisualStyleBackColor = true;
             this.backButton.Click += new System.EventHandler(this.backButton_Click);
             // 
+            // navexButton
+            // 
+            this.navexButton.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("navexButton.BackgroundImage")));
+            this.navexButton.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.navexButton.Location = new System.Drawing.Point(336, 206);
+            this.navexButton.Name = "navexButton";
+            this.navexButton.Size = new System.Drawing.Size(131, 99);
+            this.navexButton.TabIndex = 5;
+            this.navexButton.UseVisualStyleBackColor = true;
+            this.navexButton.Click += new System.EventHandler(this.navexButton_Click);
+            // 
             // regulatoryPage
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.navexButton);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.button3);
             this.Name = "regulatoryPage";
             this.Text = "regulatoryPage";
             this.ResumeLayout(false);
@@ -80,8 +81,8 @@
         }
 
         #endregion
-        private System.Windows.Forms.Button button3;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button backButton;
+        private System.Windows.Forms.Button navexButton;
     }
 }

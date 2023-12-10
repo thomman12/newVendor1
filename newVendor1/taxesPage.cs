@@ -48,5 +48,17 @@ namespace newVendor1
 
             this.Hide(); // Close the current page after navigating back
         }
+
+        private void reutersButton_Click(object sender, EventArgs e)
+        {
+            // Hide the current form
+            this.Hide();
+
+            // Create an instance of the ReutersPage form
+            ReutersPage reutersForm = new ReutersPage();
+
+            // Show the ReutersPage form
+            reutersForm.Show();
+        }
     }
 }

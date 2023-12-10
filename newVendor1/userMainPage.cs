@@ -155,5 +155,10 @@ namespace newVendor1
             // Show the userCategoriesPage form
             categoriesPage.Show();
         }
+
+        private void userMainPage_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
