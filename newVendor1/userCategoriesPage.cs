@@ -20,7 +20,7 @@ namespace newVendor1
         private void assetsButton_Click(object sender, EventArgs e)
         {
             // Create an instance of the assetsPage form
-            assetsPage assetsForm = new assetsPage();
+            assetsPage assetsForm = new assetsPage(this);
 
             // Show the assetsPage form
             assetsForm.Show();
@@ -32,7 +32,7 @@ namespace newVendor1
         private void taxesButton_Click(object sender, EventArgs e)
         {
             // Create an instance of the taxesPage form
-            taxesPage taxesForm = new taxesPage();
+            taxesPage taxesForm = new taxesPage(this);
 
             // Show the taxesPage form
             taxesForm.Show();
@@ -44,7 +44,7 @@ namespace newVendor1
         private void portfolioManagementButton_Click(object sender, EventArgs e)
         {
             // Create an instance of the PortfolioManagementPage form
-            portfolioManagementPage portfolioForm = new portfolioManagementPage();
+            portfolioManagementPage portfolioForm = new portfolioManagementPage(this);
 
             // Show the PortfolioManagementPage form
             portfolioForm.Show();
@@ -56,7 +56,7 @@ namespace newVendor1
         private void regulatoryButton_Click(object sender, EventArgs e)
         {
             // Create an instance of the RegulatoryPage form
-            regulatoryPage regulatoryForm = new regulatoryPage();
+            regulatoryPage regulatoryForm = new regulatoryPage(this);
 
             // Show the RegulatoryPage form
             regulatoryForm.Show();
@@ -65,15 +65,15 @@ namespace newVendor1
              this.Hide();
         }
 
-        private void operationalInsightsButton_Click(object sender, EventArgs e)
+        private void backButton_Click(object sender, EventArgs e)
         {
-            // Create an instance of the OperationalInsightsPage form
-            operationalInsightsPage insightsForm = new operationalInsightsPage();
+            // Assuming you're in a different form and want to go back to userMainPage
+            userMainPage mainPage = new userMainPage();
 
-            // Show the OperationalInsightsPage form
-            insightsForm.Show();
+            // Show the userMainPage form
+            mainPage.Show();
 
-            // Optionally, you can close the current form if needed
+            // Close the current form (optional, if needed)
             this.Hide();
         }
     }

@@ -94,8 +94,7 @@ namespace newVendor1
                     return "TaxesPage";
                 case "portfolio management":
                     return "PortfolioManagementPage";
-                case "operational insights":
-                    return "OperationalInsightsPage";
+                
                 case "regulatory":
                     return "RegulatoryPage";
                 default:
@@ -108,15 +107,14 @@ namespace newVendor1
             switch (categoryFormName)
             {
                 case "AssetsPage":
-                    return new assetsPage();
+                    return new assetsPage(this);
                 case "TaxesPage":
-                    return new taxesPage();
+                    return new taxesPage(this);
                 case "PortfolioManagementPage":
-                    return new portfolioManagementPage();
-                case "OperationalInsightsPage":
-                    return new operationalInsightsPage();
+                    return new portfolioManagementPage(this);
+                
                 case "RegulatoryPage":
-                    return new regulatoryPage();
+                    return new regulatoryPage(this);
                 default:
                     return null; // Category not found
             }
@@ -132,7 +130,7 @@ namespace newVendor1
                 "Assets",
                 "Taxes",
                 "Portfolio Management",
-                "Operational Insights",
+                
                 "Regulatory"
                 // Add more suggestions as needed
             });
