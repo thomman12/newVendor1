@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace newVendor1
 {
-    public partial class operationalInsightsPage : Form
+    public partial class allVendorPage : Form
     {
-        public operationalInsightsPage()
+        public allVendorPage()
         {
             InitializeComponent();
         }

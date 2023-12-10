@@ -33,7 +33,6 @@
             this.taxesButton = new System.Windows.Forms.Button();
             this.portfolioManagementButton = new System.Windows.Forms.Button();
             this.regulatoryButton = new System.Windows.Forms.Button();
-            this.operationalInsightsButton = new System.Windows.Forms.Button();
             this.backButton = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
@@ -87,16 +86,6 @@
             this.regulatoryButton.UseVisualStyleBackColor = true;
             this.regulatoryButton.Click += new System.EventHandler(this.regulatoryButton_Click);
             // 
-            // operationalInsightsButton
-            // 
-            this.operationalInsightsButton.Location = new System.Drawing.Point(359, 320);
-            this.operationalInsightsButton.Name = "operationalInsightsButton";
-            this.operationalInsightsButton.Size = new System.Drawing.Size(118, 44);
-            this.operationalInsightsButton.TabIndex = 5;
-            this.operationalInsightsButton.Text = "Operational insights";
-            this.operationalInsightsButton.UseVisualStyleBackColor = true;
-            this.operationalInsightsButton.Click += new System.EventHandler(this.operationalInsightsButton_Click);
-            // 
             // backButton
             // 
             this.backButton.Location = new System.Drawing.Point(13, 13);
@@ -105,6 +94,7 @@
             this.backButton.TabIndex = 6;
             this.backButton.Text = "Back";
             this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.Click += new System.EventHandler(this.backButton_Click);
             // 
             // userCategoriesPage
             // 
@@ -112,7 +102,6 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.backButton);
-            this.Controls.Add(this.operationalInsightsButton);
             this.Controls.Add(this.regulatoryButton);
             this.Controls.Add(this.portfolioManagementButton);
             this.Controls.Add(this.taxesButton);
@@ -132,7 +121,6 @@
         private System.Windows.Forms.Button taxesButton;
         private System.Windows.Forms.Button portfolioManagementButton;
         private System.Windows.Forms.Button regulatoryButton;
-        private System.Windows.Forms.Button operationalInsightsButton;
         private System.Windows.Forms.Button backButton;
     }
 }

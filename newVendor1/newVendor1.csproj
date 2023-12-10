@@ -46,17 +46,23 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="allVendorPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="allVendorPage.Designer.cs">
+      <DependentUpon>allVendorPage.cs</DependentUpon>
+    </Compile>
     <Compile Include="assetsPage.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="assetsPage.Designer.cs">
       <DependentUpon>assetsPage.cs</DependentUpon>
     </Compile>
-    <Compile Include="operationalInsightsPage.cs">
+    <Compile Include="ibmPage.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="operationalInsightsPage.Designer.cs">
-      <DependentUpon>operationalInsightsPage.cs</DependentUpon>
+    <Compile Include="ibmPage.Designer.cs">
+      <DependentUpon>ibmPage.cs</DependentUpon>
     </Compile>
     <Compile Include="portfolioManagementPage.cs">
       <SubType>Form</SubType>
@@ -90,8 +96,17 @@
     <Compile Include="userMainPage.Designer.cs">
       <DependentUpon>userMainPage.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="allVendorPage.resx">
+      <DependentUpon>allVendorPage.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="assetsPage.resx">
       <DependentUpon>assetsPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ibmPage.resx">
+      <DependentUpon>ibmPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="portfolioManagementPage.resx">
+      <DependentUpon>portfolioManagementPage.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -102,6 +117,12 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="regulatoryPage.resx">
+      <DependentUpon>regulatoryPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="taxesPage.resx">
+      <DependentUpon>taxesPage.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="userCategoriesPage.resx">
       <DependentUpon>userCategoriesPage.cs</DependentUpon>
     </EmbeddedResource>
