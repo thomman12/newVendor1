@@ -19,7 +19,9 @@ namespace newVendor1
 
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
+            
             System.Diagnostics.Process.Start("https://tax.thomsonreuters.com/en");
+             //LINK TO THE WEBSITE
         }
 
         private void backButton_Click(object sender, EventArgs e)

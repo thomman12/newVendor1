@@ -20,6 +20,7 @@ namespace newVendor1
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             System.Diagnostics.Process.Start("https://www.navex.com/en-gb/");
+            // LINK TO THE WEBSITE
         }
 
         private void backButton_Click(object sender, EventArgs e)

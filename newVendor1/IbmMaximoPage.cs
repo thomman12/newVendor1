@@ -20,6 +20,7 @@ namespace newVendor1
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             System.Diagnostics.Process.Start("https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf");
+            //LINK TO THE PDF PAGE
         }
 
         private void BackButton_Click(object sender, EventArgs e)
