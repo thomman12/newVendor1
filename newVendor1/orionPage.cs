@@ -32,6 +32,7 @@ namespace newVendor1
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             System.Diagnostics.Process.Start("https://orion.com/advisor-tech");
+            //LINK TO THE WEBSITE
         }
 
         private void OrionConnectButton_Click(object sender, EventArgs e)

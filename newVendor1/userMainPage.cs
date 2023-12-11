@@ -135,7 +135,7 @@ namespace newVendor1
                 // Add more suggestions as needed
             });
 
-            // Assign the custom AutoCompleteStringCollection to the TextBox
+            
             searchTextBox.AutoCompleteCustomSource = autoCompleteSuggestions;
             searchTextBox.AutoCompleteMode = AutoCompleteMode.Suggest;
             searchTextBox.AutoCompleteSource = AutoCompleteSource.CustomSource;
@@ -157,6 +157,11 @@ namespace newVendor1
         }
 
         private void userMainPage_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void searchTextBox_TextChanged(object sender, EventArgs e)
         {
 
         }

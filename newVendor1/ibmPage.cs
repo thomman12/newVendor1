@@ -25,7 +25,7 @@ namespace newVendor1
             // Show the assetsPage form
             assetsForm.Show();
 
-            // Optionally, you can close the current form if needed
+            
             this.Hide();
 
 
@@ -34,6 +34,7 @@ namespace newVendor1
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             System.Diagnostics.Process.Start("https://www.ibm.com/uk-en");
+            //LINK TO THE WEBSITE
         }
 
         private void webBrowser1_DocumentCompleted(object sender, WebBrowserDocumentCompletedEventArgs e)
